@@ -3,11 +3,11 @@
 
 A small re-implementation of the synthetic experiment from:
 
-L. Chen, J. Liu, A. L. F. de Almeida, C. Zhu, Y. Liu, "Implicit neural functional tensor train for multivariate function approximation", *Signal Processing* 249 (2026) 110759.
+L. Chen, J. Liu, A. L. F. de Almeida, C. Zhu, Y. Liu, "Implicit neural functional tensor train for multivariate function approximation", *Signal Processing* 249 (2026). 
 
 ## What I did
 - Implemented INFTT for two input variables: two small SIREN networks (cores), one per input, whose outputs are multiplied in a tensor-train chain.
-- Reproduced the paper's synthetic experiment (Section 4.1, Fig. 2): recovering a smooth function from 1,000 noisy, scattered points.
+- Reproduced the paper's synthetic experiment (Section 4.1): recovering a smooth function from 1,000 noisy, scattered points.
 
 
 ## What I observed
